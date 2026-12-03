@@ -3,8 +3,8 @@
 	"credit": "Made by Ink-cana",
 	"parent": "item/handheld_rod",
 	"textures": {
-		"particle": "concile:item/canne_aurore",
-		"layer0": "concile:item/canne_aurore"
+		"particle": "herobrine:item/canne_aurore",
+		"layer0": "herobrine:item/canne_aurore"
 	},
 	"gui_light": "front",
 	"display": {
