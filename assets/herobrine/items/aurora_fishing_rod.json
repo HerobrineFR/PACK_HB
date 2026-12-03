@@ -1,0 +1,26 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "cases": [
+      {
+        "when": "canne_aurore",
+        "model": {
+          "type": "minecraft:empty"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:condition",
+      "property": "minecraft:fishing_rod/cast",
+      "on_true": {
+        "type": "minecraft:model",
+        "model": "herobrine:item/canne_aurore_cast"
+      },
+      "on_false": {
+        "type": "minecraft:model",
+        "model": "herobrine:item/canne_aurore"
+      }
+    }
+  }
+}

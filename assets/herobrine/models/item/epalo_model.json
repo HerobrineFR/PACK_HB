@@ -1,0 +1,8 @@
+{
+	"format_version": "1.9.0",
+	"credit": "Made with Blockbench by Sprime",
+	"parent": "herobrine:parent/plushie",
+	"textures": {
+		"0": "herobrine:item/epalo_texture"
+	}
+}

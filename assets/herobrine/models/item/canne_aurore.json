@@ -1,0 +1,51 @@
+{
+	"format_version": "1.21.6",
+	"credit": "Made by Ink-cana",
+	"parent": "item/handheld_rod",
+	"textures": {
+		"particle": "herobrine:item/canne_aurore",
+		"layer0": "herobrine:item/canne_aurore"
+	},
+	"gui_light": "front",
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [33.5, 90, 0],
+			"translation": [0, 16, -1.25],
+			"scale": [1.8, 1.8, 0.85]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [71, 0, 4.25],
+			"translation": [-7, -7.25, 7],
+			"scale": [1.8, 1.8, 0.85]
+		},
+		"firstperson_righthand": {
+			"rotation": [25.25, 90, 0],
+			"translation": [1, 8.5, -1.25],
+			"scale": [1, 1, 0.68]
+		},
+		"firstperson_lefthand": {
+			"rotation": [25.25, -90, 0],
+			"translation": [0.5, 8.5, 7],
+			"scale": [0.1, 0.1, 0.1]
+		},
+		"ground": {
+			"translation": [2.75, 7, 0],
+			"scale": [0.8, 0.8, 1]
+		},
+		"gui": {
+			"scale": [0.9, 0.9, 1]
+		},
+		"head": {
+			"rotation": [8.25, 90, 0],
+			"translation": [0, 6.75, -8.5]
+		},
+		"fixed": {
+			"translation": [0, 0, -0.75],
+			"scale": [3.6, 3.6, 1.5]
+		},
+		"on_shelf": {
+			"translation": [0.5, 8.25, 0],
+			"scale": [2, 2, 1]
+		}
+	}
+}
