@@ -1,0 +1,4 @@
+{
+  "condition": "!faHorse",
+  "fallback": "assets/minecraft/optifine/cem/horse_saddle_fusion.jem"
+}
