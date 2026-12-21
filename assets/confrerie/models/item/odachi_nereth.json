@@ -1,0 +1,46 @@
+{
+	"format_version": "1.21.11",
+	"credit": "Made by Letutout for Herobrine.fr",
+	"parent": "item/handheld",
+	"textures": {
+		"particle": "confrerie:item/odachi_nereth",
+		"layer0": "confrerie:item/odachi_nereth"
+	},
+	"gui_light": "front",
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [-35.5, -90, 0],
+			"translation": [0, 9.25, 6.5],
+			"scale": [1.8, 1.8, 0.85]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [-35.5, 90, 0],
+			"translation": [0, 9.25, 6.5],
+			"scale": [1.8, 1.8, 0.85]
+		},
+		"firstperson_righthand": {
+			"rotation": [-35.5, -90, 42],
+			"translation": [4.75, 9.25, -4],
+			"scale": [1.8, 1.8, 0.85]
+		},
+		"firstperson_lefthand": {
+			"rotation": [-122, 90, 42],
+			"translation": [4.75, 9.25, -4],
+			"scale": [1.8, 1.8, 0.85]
+		},
+		"ground": {
+			"translation": [2.75, 9, 0],
+			"scale": [1.8, 1.8, 1]
+		},
+		"gui": {
+			"rotation": [0, 0, 90],
+			"translation": [-2.75, 2.75, 0],
+			"scale": [1.35, 1.35, 1]
+		},
+		"fixed": {
+			"rotation": [0, 0, -40],
+			"translation": [6.25, -5, -0.25],
+			"scale": [3.6, 3.6, 1.5]
+		}
+	}
+}
