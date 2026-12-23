@@ -1,0 +1,47 @@
+{
+	"format_version": "1.21.11",
+	"credit": "Made by Letutout for Herobrine.fr",
+	"parent": "item/handheld",
+	"textures": {
+		"particle": "confrerie:item/odachi_nereth_fourreau",
+		"layer0": "confrerie:item/odachi_nereth_fourreau"
+	},
+	"gui_light": "front",
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [-112.5, 0, 30.5],
+			"translation": [-6.75, -6.75, 5.5],
+			"scale": [1.8, 1.8, 0.85]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [-112.5, -180, -30],
+			"translation": [-6.75, -6.75, 6],
+			"scale": [1.8, 1.8, 0.85]
+		},
+		"firstperson_righthand": {
+			"rotation": [118.5, -90, 0],
+			"translation": [-23, -0.75, 2.75],
+			"scale": [1.8, 1.8, 0.85]
+		},
+		"firstperson_lefthand": {
+			"rotation": [118.5, 90, 0],
+			"translation": [-23, -0.75, 2.75],
+			"scale": [1.8, 1.8, 0.85]
+		},
+		"ground": {
+			"rotation": [180, 0, 0],
+			"translation": [2.75, 1.25, 0],
+			"scale": [1.8, 1.8, 1]
+		},
+		"gui": {
+			"rotation": [0, 0, -90],
+			"translation": [2.75, -3, 0],
+			"scale": [1.35, 1.35, 1]
+		},
+		"fixed": {
+			"rotation": [-180, 0, 140],
+			"translation": [-6, -3.5, -0.25],
+			"scale": [3.6, 3.6, 1.5]
+		}
+	}
+}
