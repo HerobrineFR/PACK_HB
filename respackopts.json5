@@ -1,0 +1,8 @@
+{
+  "id": "hb",
+  "version": 13,
+  "capabilities": ["FileFilter"],
+  "conf": {
+    "faHorse": false
+  }
+}

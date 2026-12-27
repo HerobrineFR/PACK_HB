@@ -16,6 +16,11 @@ Catching the Sky by Bernard Asselin<br>
 - Model and texture from Miniatura pack :<br>
 [https://miniaturia.club/en/cit/]()
 
+### Horse models and animations
+
+- Horse and horse saddle models modified from Fresh Animations by FreshLX<br>
+[https://modrinth.com/resourcepack/fresh-animations](https://modrinth.com/resourcepack/fresh-animations)
+
 ## Herobrine.fr contributors
 
 ### Resourcepack maintainers

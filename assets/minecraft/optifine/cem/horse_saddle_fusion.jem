@@ -1,0 +1,909 @@
+{
+  "credit": "Created by FreshLX for Fresh Animations",
+  "textureSize": [
+    64,
+    64
+  ],
+  "models": [
+    {
+      "part": "head",
+      "id": "head",
+      "invertAxis": "xy",
+      "translate": [
+        0,
+        0,
+        0
+      ],
+      "submodels": [
+        {
+          "id": "Created_by_FreshLX_for_Fresh_Animations",
+          "invertAxis": "xy",
+          "translate": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "animations": [
+        {
+          "varb.21_2_plus": "true",
+          "varb.is_zombie": "false",
+          "varb.is_skeleton": "false"
+        }
+      ]
+    },
+    {
+      "part": "root",
+      "id": "root",
+      "invertAxis": "xy",
+      "translate": [
+        0,
+        0,
+        0
+      ],
+      "model": "horse_animations.jpm"
+    },
+    {
+      "part": "body",
+      "id": "body",
+      "invertAxis": "xy",
+      "translate": [
+        0,
+        -15,
+        0
+      ],
+      "submodels": [
+        {
+          "id": "saddle2",
+          "invertAxis": "xy",
+          "translate": [
+            0,
+            15,
+            0
+          ],
+          "boxes": [
+            {
+              "coordinates": [
+                -5,
+                4.8,
+                -3.6,
+                10,
+                1.2,
+                9
+              ],
+              "uvNorth": [
+                35,
+                9,
+                45,
+                11
+              ],
+              "uvEast": [
+                26,
+                9,
+                35,
+                11
+              ],
+              "uvSouth": [
+                54,
+                9,
+                64,
+                11
+              ],
+              "uvWest": [
+                45,
+                9,
+                54,
+                11
+              ],
+              "uvUp": [
+                45,
+                9,
+                35,
+                0
+              ],
+              "uvDown": [
+                55,
+                0,
+                45,
+                9
+              ],
+              "sizeAdd": 0.5
+            }
+          ],
+          "submodels": [
+            {
+              "id": "right_saddle",
+              "invertAxis": "xy",
+              "translate": [
+                5.4,
+                5.5,
+                -1.5
+              ],
+              "boxes": [
+                {
+                  "coordinates": [
+                    -0.5,
+                    -8.25,
+                    -0.9,
+                    0,
+                    6.8,
+                    2.35
+                  ],
+                  "uvEast": [
+                    31,
+                    11,
+                    34,
+                    18
+                  ],
+                  "sizeAdd": 0.5
+                }
+              ]
+            },
+            {
+              "id": "left_saddle",
+              "invertAxis": "xy",
+              "translate": [
+                -5.4,
+                5.5,
+                -1.5
+              ],
+              "boxes": [
+                {
+                  "coordinates": [
+                    0.5,
+                    -8.25,
+                    -0.9,
+                    0,
+                    6.8,
+                    2.35
+                  ],
+                  "uvWest": [
+                    46,
+                    11,
+                    49,
+                    18
+                  ],
+                  "sizeAdd": 0.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "neck2",
+          "invertAxis": "xy",
+          "translate": [
+            0,
+            19,
+            -6
+          ],
+          "submodels": [
+            {
+              "id": "neck3",
+              "invertAxis": "xy",
+              "translate": [
+                0,
+                -2,
+                -3
+              ]
+            },
+            {
+              "id": "mane2",
+              "invertAxis": "xy",
+              "translate": [
+                0,
+                2,
+                2
+              ]
+            },
+            {
+              "id": "head2",
+              "invertAxis": "xy",
+              "translate": [
+                0,
+                9,
+                -1
+              ],
+              "boxes": [
+                {
+                  "coordinates": [
+                    -3,
+                    0,
+                    -4,
+                    6,
+                    5,
+                    7
+                  ],
+                  "textureOffset": [
+                    0,
+                    0
+                  ],
+                  "sizeAdd": 0.25
+                }
+              ],
+              "submodels": [
+                {
+                  "id": "snout2",
+                  "invertAxis": "xy",
+                  "translate": [
+                    0,
+                    3,
+                    -4
+                  ],
+                  "submodels": [
+                    {
+                      "id": "hb_noseband",
+                      "invertAxis": "xy",
+                      "translate": [
+                        0,
+                        -31,
+                        11
+                      ],
+                      "texture": "textures/entity/equipment/horse_saddle/druisson_saddle.png",
+                      "textureSize": [
+                        64,
+                        64
+                      ],
+                      "boxes": [
+                        {
+                          "coordinates": [
+                            -2,
+                            29,
+                            -12,
+                            4,
+                            3,
+                            2
+                          ],
+                          "textureOffset": [
+                            19,
+                            1
+                          ],
+                          "sizeAdd": 0.2
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "headpiece2",
+                  "invertAxis": "xy",
+                  "translate": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "boxes": [
+                    {
+                      "coordinates": [
+                        -3,
+                        0,
+                        -4,
+                        6,
+                        5,
+                        7
+                      ],
+                      "textureOffset": [
+                        0,
+                        0
+                      ],
+                      "sizeAdd": 0.25
+                    }
+                  ],
+                  "submodels": [
+                    {
+                      "id": "headpiece_snout",
+                      "invertAxis": "xy",
+                      "translate": [
+                        0,
+                        3,
+                        -4
+                      ],
+                      "boxes": [
+                        {
+                          "coordinates": [
+                            -2,
+                            -3,
+                            -1.75,
+                            4,
+                            5,
+                            1.55
+                          ],
+                          "uvNorth": [
+                            21,
+                            2,
+                            25,
+                            7
+                          ],
+                          "uvEast": [
+                            19,
+                            2,
+                            21,
+                            7
+                          ],
+                          "uvSouth": [
+                            27,
+                            2,
+                            31,
+                            7
+                          ],
+                          "uvWest": [
+                            25,
+                            2,
+                            27,
+                            7
+                          ],
+                          "uvUp": [
+                            25,
+                            2,
+                            21,
+                            0
+                          ],
+                          "uvDown": [
+                            29,
+                            0,
+                            25,
+                            2
+                          ],
+                          "sizeAdd": 0.25
+                        },
+                        {
+                          "coordinates": [
+                            1.9,
+                            -2,
+                            -4,
+                            1,
+                            2,
+                            2
+                          ],
+                          "textureOffset": [
+                            29,
+                            5
+                          ]
+                        },
+                        {
+                          "coordinates": [
+                            -2.9,
+                            -2,
+                            -4,
+                            1,
+                            2,
+                            2
+                          ],
+                          "textureOffset": [
+                            29,
+                            5
+                          ]
+                        }
+                      ],
+                      "submodels": [
+                        {
+                          "id": "left_rein2",
+                          "invertAxis": "xy",
+                          "translate": [
+                            3,
+                            -1,
+                            -3
+                          ],
+                          "rotate": [
+                            90,
+                            0,
+                            0
+                          ],
+                          "submodels": [
+                            {
+                              "id": "left_rein3",
+                              "invertAxis": "xy",
+                              "translate": [
+                                0,
+                                0,
+                                0
+                              ],
+                              "boxes": [
+                                {
+                                  "coordinates": [
+                                    0,
+                                    -2,
+                                    0.5,
+                                    0,
+                                    3,
+                                    16
+                                  ],
+                                  "uvEast": [
+                                    64,
+                                    18,
+                                    48,
+                                    21
+                                  ],
+                                  "uvWest": [
+                                    48,
+                                    18,
+                                    32,
+                                    21
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "right_rein2",
+                          "invertAxis": "xy",
+                          "translate": [
+                            -3,
+                            -1,
+                            -3
+                          ],
+                          "rotate": [
+                            90,
+                            0,
+                            0
+                          ],
+                          "submodels": [
+                            {
+                              "id": "right_rein3",
+                              "invertAxis": "xy",
+                              "translate": [
+                                0,
+                                0,
+                                0
+                              ],
+                              "boxes": [
+                                {
+                                  "coordinates": [
+                                    0,
+                                    -2,
+                                    0.5,
+                                    0,
+                                    3,
+                                    16
+                                  ],
+                                  "uvEast": [
+                                    32,
+                                    18,
+                                    48,
+                                    21
+                                  ],
+                                  "uvWest": [
+                                    48,
+                                    18,
+                                    64,
+                                    21
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "left_ear2",
+                  "invertAxis": "xy",
+                  "mirrorTexture": "u",
+                  "translate": [
+                    -1.35,
+                    5,
+                    2.85
+                  ]
+                },
+                {
+                  "id": "right_ear2",
+                  "invertAxis": "xy",
+                  "translate": [
+                    1.35,
+                    5,
+                    2.85
+                  ]
+                },
+                {
+                  "id": "mane3",
+                  "invertAxis": "xy",
+                  "translate": [
+                    0,
+                    4,
+                    3
+                  ]
+                },
+                {
+                  "id": "right_eye",
+                  "invertAxis": "xy",
+                  "translate": [
+                    3,
+                    4,
+                    -1
+                  ],
+                  "rotate": [
+                    0,
+                    -90,
+                    0
+                  ],
+                  "submodels": [
+                    {
+                      "id": "r_pupil",
+                      "invertAxis": "xy",
+                      "translate": [
+                        -1,
+                        -1,
+                        0
+                      ]
+                    },
+                    {
+                      "id": "r_eye_white",
+                      "invertAxis": "xy",
+                      "translate": [
+                        -1,
+                        -1,
+                        0
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "left_eye",
+                  "invertAxis": "xy",
+                  "translate": [
+                    -3,
+                    4,
+                    -1
+                  ],
+                  "rotate": [
+                    0,
+                    90,
+                    0
+                  ],
+                  "submodels": [
+                    {
+                      "id": "l_pupil",
+                      "invertAxis": "xy",
+                      "translate": [
+                        1,
+                        -1,
+                        0
+                      ]
+                    },
+                    {
+                      "id": "l_eye_white",
+                      "invertAxis": "xy",
+                      "translate": [
+                        1,
+                        -1,
+                        0
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "hb_headpiece",
+                  "invertAxis": "xy",
+                  "translate": [
+                    0,
+                    -28,
+                    6.9
+                  ],
+                  "texture": "textures/entity/equipment/horse_saddle/druisson_saddle.png",
+                  "textureSize": [
+                    64,
+                    64
+                  ],
+                  "boxes": [
+                    {
+                      "coordinates": [
+                        -3,
+                        29,
+                        -9.8,
+                        6,
+                        5,
+                        6
+                      ],
+                      "textureOffset": [
+                        1,
+                        1
+                      ],
+                      "sizeAdd": 0.2
+                    }
+                  ]
+                },
+                {
+                  "id": "hb_left_rein",
+                  "invertAxis": "xy",
+                  "translate": [
+                    0,
+                    -6,
+                    -2
+                  ],
+                  "texture": "textures/entity/equipment/horse_saddle/druisson_saddle.png",
+                  "textureSize": [
+                    64,
+                    64
+                  ],
+                  "boxes": [
+                    {
+                      "coordinates": [
+                        -2.35,
+                        0.0,
+                        -10.0,
+                        0,
+                        7,
+                        16
+                      ],
+                      "textureOffset": [
+                        32,
+                        2
+                      ]
+                    }
+                  ],
+                  "rotate": [
+                    30,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "id": "hb_right_rein",
+                  "invertAxis": "xy",
+                  "translate": [
+                    0,
+                    -6,
+                    -2
+                  ],
+                  "texture": "textures/entity/equipment/horse_saddle/druisson_saddle.png",
+                  "textureSize": [
+                    64,
+                    64
+                  ],
+                  "boxes": [
+                    {
+                      "coordinates": [
+                        2.35,
+                        0.0,
+                        -10.0,
+                        0,
+                        7,
+                        16
+                      ],
+                      "textureOffset": [
+                        32,
+                        2
+                      ]
+                    }
+                  ],
+                  "rotate": [
+                    30,
+                    0,
+                    0
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tail2",
+          "invertAxis": "xy",
+          "translate": [
+            0,
+            19.75,
+            10
+          ],
+          "rotate": [
+            -15,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "hb_saddle",
+          "invertAxis": "xy",
+          "translate": [
+            0,
+            0,
+            0
+          ],
+          "texture": "textures/entity/equipment/horse_saddle/druisson_saddle.png",
+          "textureSize": [
+            64,
+            64
+          ],
+          "boxes": [
+            {
+              "coordinates": [
+                -5,
+                12,
+                -3,
+                10,
+                9,
+                9
+              ],
+              "textureOffset": [
+                26,
+                0
+              ],
+              "sizeAdd": 0.5
+            }
+          ]
+        }
+      ],
+      "animations": [
+        {
+          "hb_left_rein.visible": "is_ridden",
+          "hb_right_rein.visible": "is_ridden"
+        }
+      ]
+    },
+    {
+      "part": "front_right_leg",
+      "id": "front_right_leg",
+      "invertAxis": "xy",
+      "translate": [
+        -3,
+        -1,
+        9
+      ]
+    },
+    {
+      "part": "front_left_leg",
+      "id": "front_left_leg",
+      "invertAxis": "xy",
+      "mirrorTexture": "u",
+      "translate": [
+        3,
+        -1,
+        9
+      ]
+    },
+    {
+      "part": "back_right_leg",
+      "id": "back_right_leg",
+      "invertAxis": "xy",
+      "translate": [
+        -3,
+        -1,
+        -9
+      ]
+    },
+    {
+      "part": "back_left_leg",
+      "id": "back_left_leg",
+      "invertAxis": "xy",
+      "mirrorTexture": "u",
+      "translate": [
+        3,
+        -1,
+        -9
+      ]
+    },
+    {
+      "part": "left_ear",
+      "id": "left_ear",
+      "invertAxis": "xy",
+      "translate": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "part": "right_ear",
+      "id": "right_ear",
+      "invertAxis": "xy",
+      "translate": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "part": "neck",
+      "id": "neck",
+      "invertAxis": "xy",
+      "translate": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "part": "mouth",
+      "id": "mouth",
+      "invertAxis": "xy",
+      "translate": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "part": "mane",
+      "id": "mane",
+      "invertAxis": "xy",
+      "translate": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "part": "tail",
+      "id": "tail",
+      "invertAxis": "xy",
+      "translate": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "part": "saddle",
+      "id": "saddle",
+      "invertAxis": "xy",
+      "translate": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "part": "head_saddle",
+      "id": "head_saddle",
+      "invertAxis": "xy",
+      "translate": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "part": "mouth_saddle_wrap",
+      "id": "mouth_saddle_wrap",
+      "invertAxis": "xy",
+      "translate": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "part": "left_saddle_mouth",
+      "id": "left_saddle_mouth",
+      "invertAxis": "xy",
+      "translate": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "part": "right_saddle_mouth",
+      "id": "right_saddle_mouth",
+      "invertAxis": "xy",
+      "translate": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "part": "left_saddle_line",
+      "id": "left_saddle_line",
+      "invertAxis": "xy",
+      "translate": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "part": "right_saddle_line",
+      "id": "right_saddle_line",
+      "invertAxis": "xy",
+      "translate": [
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}
